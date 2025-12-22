@@ -17,7 +17,7 @@ I’m an **Artificial Intelligence & Machine Learning undergraduate** at **SRM I
 I enjoy learning by *building things*, understanding how systems work end-to-end, and growing through real-world exposure like hackathons and hands-on projects.
 
 - 🎓 B.Tech CSE (AIML) 
-- 🧠 Interested in **Agentic AI**, and **LLM-based systems**
+- 🧠 Interested in **AI**, and **LLM-based systems**
 - 🚀 Goal: grow into a confident AI engineer with strong fundamentals and clarity
 
 ---
