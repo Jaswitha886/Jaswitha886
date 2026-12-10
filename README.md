@@ -56,7 +56,7 @@ A wellness-focused AI app inspired by traditional home remedies.
 ## 🛠 Technical Skills
 
 **Programming Languages**  
-- C, C++, Python, Java *(Beginner–Intermediate, improving through projects)*
+- C, C++, Python, Java
 
 **Web Technologies**  
 - HTML, CSS, JavaScript  
