@@ -189,11 +189,11 @@ I believe good development comes from curiosity, experimentation and the willing
 
 **Learning something new. Building something useful. Repeating.**
 
-<br/><br/>
+<br/>
 
 *"Every project teaches me what a tutorial can't."*
 
-<br/><br/>
+<br/>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9068D8,50:38265F,100:17152B&height=120&section=footer"/>
 
