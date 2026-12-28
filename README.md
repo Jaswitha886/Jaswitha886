@@ -166,7 +166,14 @@ An AI wellness assistant designed to provide accessible information about tradit
 
 <br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Jaswitha886&bg_color=1a1730&color=c4b5fd&line=9875e8&point=ffffff&area=true&hide_border=true&custom_title=Jaswitha%20Sai%20Rajanala's%20Contribution%20Graph"/>
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Jaswitha886&bg_color=1a1730&color=c4b5fd&line=9875e8&point=ffffff&area=true&hide_border=true&custom_title=Jaswitha%20Sai%20Rajanala%20%E2%80%94%20GitHub%20Activity"/>
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jaswitha886&theme=tokyonight"/>
+
+</div>
 
 </div>
 
@@ -195,3 +202,5 @@ I believe good development comes from curiosity, experimentation and the willing
 <!-- ================================================= -->
 <!--                    END OF PROFILE                  -->
 <!-- ================================================= -->
+
+
