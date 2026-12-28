@@ -11,15 +11,15 @@
 
 ### AI/ML Engineering Student · Developer · Curious Builder
 
-<a href="https://www.linkedin.com/in/jaswitha-sai-rajanala-7003b8330/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-8B6DE9?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:jaswitha0808@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-8B6DE9?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://github.com/Jaswitha886">
-<img src="https://img.shields.io/badge/GitHub-Profile-8B6DE9?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/jaswitha-sai-rajanala-7003b8330/">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:jaswitha0808@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" width="40" alt="Mail"/>
+  </a>
+</p>
 
 <br/><br/>
 
